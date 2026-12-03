@@ -1,6 +1,6 @@
 # dp-sensitivitas-pso-ga
 
-Program untuk Tugas Besar mata kuliah **Keamanan Privasi Pengguna Sekuritas** (S2 Ilmu Forensik, Telkom University).
+Program untuk Tugas Besar mata kuliah **Keamanan dan Privasi untuk Pengguna Teknologi Informasi** (S2 Ilmu Forensik, Telkom University).
 
 Program ini merekonstruksi alur lima langkah pada paper rujukan, lalu membandingkan **PSO standar** dan **GA standar** dalam mencari budget ε tiap partisi sensitivitas:
 
