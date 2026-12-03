@@ -1,0 +1,7 @@
+# hasil eksperimen dan data tidak masuk repositori
+hasil/
+data/
+
+__pycache__/
+*.pyc
+.venv/
