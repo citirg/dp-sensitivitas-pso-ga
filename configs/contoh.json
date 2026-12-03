@@ -1,0 +1,14 @@
+{
+  "name": "contoh",
+  "csv": "data/contoh_primer.csv",
+  "ei": ["kode_responden"],
+  "nsa": ["waktu_isi"],
+  "numeric_qid": ["usia", "lama_investasi_bulan", "frekuensi_transaksi_bulan"],
+  "categorical_qid": ["gender", "pendidikan", "pekerjaan", "provinsi"],
+  "sa": "profil_risiko",
+  "numeric_bounds": {
+    "usia": [17, 70],
+    "lama_investasi_bulan": [0, 120],
+    "frekuensi_transaksi_bulan": [0, 40]
+  }
+}
