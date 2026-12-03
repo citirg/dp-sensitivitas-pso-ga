@@ -1,0 +1,10 @@
+{
+  "name": "bank",
+  "csv": "data/bank.csv",
+  "nsa": ["default", "day", "month", "pdays", "previous", "poutcome"],
+  "numeric_qid": ["age", "balance", "duration", "campaign"],
+  "categorical_qid": ["job", "marital", "education", "housing", "loan", "contact"],
+  "sa": "y",
+  "numeric_bounds": {"age": [18, 95], "balance": [-10000, 110000], "duration": [0, 5000], "campaign": [1, 65]},
+  "k": 10
+}
