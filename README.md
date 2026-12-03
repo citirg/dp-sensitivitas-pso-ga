@@ -118,3 +118,13 @@ unduh_data.py          pengunduh data sekunder
 buat_contoh_primer.py  pembuat data contoh sintetis (data/contoh_primer.csv)
 configs/               konfigurasi tiap dataset
 ```
+
+## Gambar LaTeX standalone
+
+Untuk laporan di Overleaf, jalankan `dpkustom_latex.py` sebagai pengganti `dpkustom.py` (opsinya sama):
+
+```bash
+python dpkustom_latex.py --config configs/primer.json
+```
+
+Selain semua keluaran di atas, folder `hasil/<nama>/` akan berisi `gambar_elbow.tex` dan `gambar_konvergensi.tex` (pgfplots, `\documentclass{standalone}`). Unggah kedua berkas itu ke proyek Overleaf, lalu panggil dengan `\includestandalone`.
