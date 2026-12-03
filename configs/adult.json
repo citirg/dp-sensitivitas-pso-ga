@@ -1,0 +1,10 @@
+{
+  "name": "adult",
+  "csv": "data/adult.csv",
+  "nsa": ["fnlwgt", "education", "capital_gain", "capital_loss", "native_country"],
+  "numeric_qid": ["age", "education_num", "hours_per_week"],
+  "categorical_qid": ["workclass", "marital_status", "occupation", "relationship", "race", "gender"],
+  "sa": "income",
+  "numeric_bounds": {"age": [17, 90], "education_num": [1, 16], "hours_per_week": [1, 99]},
+  "k": 7
+}
