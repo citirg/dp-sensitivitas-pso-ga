@@ -1,0 +1,9 @@
+{
+  "name": "compas",
+  "csv": "data/compas.csv",
+  "numeric_qid": ["age", "priors_count"],
+  "categorical_qid": ["gender", "race", "c_charge_degree"],
+  "sa": "two_year_recid",
+  "numeric_bounds": {"age": [18, 100], "priors_count": [0, 40]},
+  "k": 5
+}
